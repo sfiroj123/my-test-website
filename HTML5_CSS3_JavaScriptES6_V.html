@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Most Used Web Controls – Test Website</title>
+
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; }
+        header { background: #2d6cdf; color: white; padding: 20px; text-align: center; }
+        section { background: white; margin: 20px auto; padding: 20px; width: 90%; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h2 { color: #2d6cdf; }
+        label { display: block; margin-top: 10px; }
+        input, select, textarea { width: 300px; padding: 6px; margin-top: 5px; }
+        button { padding: 10px 16px; margin-top: 10px; background: #2d6cdf; color: white; border: none; cursor: pointer; border-radius: 4px; }
+        button:hover { background: #1e4fb8; }
+        .icon-btn { background: #444; }
+        .toggle { width: 50px; height: 25px; position: relative; display: inline-block; }
+        .toggle input { display: none; }
+        .slider { position: absolute; cursor: pointer; background: #ccc; border-radius: 25px; top: 0; left: 0; right: 0; bottom: 0; transition: .4s; }
+        .slider:before { content: ""; position: absolute; width: 20px; height: 20px; left: 3px; bottom: 3px; background: white; border-radius: 50%; transition: .4s; }
+        input:checked + .slider { background: #2d6cdf; }
+        input:checked + .slider:before { transform: translateX(24px); }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        table, th, td { border: 1px solid #ccc; }
+        th, td { padding: 10px; text-align: left; }
+        .card { padding: 15px; border: 1px solid #ddd; border-radius: 6px; background: #fafafa; margin-top: 10px; }
+        .accordion { cursor: pointer; padding: 10px; background: #eee; border: none; width: 100%; text-align: left; }
+        .panel { display: none; padding: 10px; background: #fafafa; }
+    </style>
+
+    <script>
+        function showSubmit() { alert("Form submitted!"); }
+        function showReset() { alert("Form reset!"); }
+        function showTest() { alert("Test button clicked!"); }
+
+        function toggleAccordion(id) {
+            const panel = document.getElementById(id);
+            panel.style.display = panel.style.display === "block" ? "none" : "block";
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Most Used Web Controls – Test Website</h1>
+</header>
+
+<!-- 1. TEXT INPUTS -->
+<section>
+    <h2>1. Text Inputs</h2>
+
+    <label>Textbox:</label>
+    <input type="text">
+
+    <label>Password:</label>
+    <input type="password">
+
+    <label>Email:</label>
+    <input type="email">
+
+    <label>Number:</label>
+    <input type="number">
+
+    <label>Search:</label>
+    <input type="search">
+
+    <label>Multiline Textbox:</label>
+    <textarea rows="3"></textarea>
+</section>
+
+<!-- 2. SELECTION CONTROLS -->
+<section>
+    <h2>2. Selection Controls</h2>
+
+    <label>Dropdown:</label>
+    <select>
+        <option>Option 1</option>
+        <option>Option 2</option>
+    </select>
+
+    <label>Multi-select:</label>
+    <select multiple size="3">
+        <option>Red</option>
+        <option>Blue</option>
+        <option>Green</option>
+    </select>
+
+    <label>Radio Buttons:</label>
+    <input type="radio" name="r"> Yes
+    <input type="radio" name="r"> No
+
+    <label>Checkboxes:</label>
+    <input type="checkbox"> A
+    <input type="checkbox"> B
+</section>
+
+<!-- 3. BUTTONS -->
+<section>
+    <h2>3. Buttons</h2>
+
+    <button onclick="showTest()">Standard Button</button>
+    <button onclick="showSubmit()">Submit Button</button>
+    <button onclick="showReset()">Reset Button</button>
+
+    <button class="icon-btn">⭐ Icon Button</button>
+
+    <label>Toggle Button:</label>
+    <label class="toggle">
+        <input type="checkbox">
+        <span class="slider"></span>
+    </label>
+</section>
+
+<!-- 4. FILE & MEDIA -->
+<section>
+    <h2>4. File & Media Inputs</h2>
+
+    <label>File Upload:</label>
+    <input type="file">
+
+    <label>Image Upload:</label>
+    <input type="file" accept="image/*">
+
+    <label>Video Upload:</label>
+    <input type="file" accept="video/*">
+</section>
+
+<!-- 5. DATE & TIME -->
+<section>
+    <h2>5. Date & Time Controls</h2>
+
+    <label>Date Picker:</label>
+    <input type="date">
+
+    <label>Time Picker:</label>
+    <input type="time">
+
+    <label>Date-Time Picker:</label>
+    <input type="datetime-local">
+
+    <label>Month Picker:</label>
+    <input type="month">
+</section>
+
+<!-- 6. SLIDERS -->
+<section>
+    <h2>6. Sliders & Numeric Controls</h2>
+
+    <label>Range Slider:</label>
+    <input type="range">
+
+    <label>Spinner:</label>
+    <input type="number" min="1" max="10">
+
+    <label>Progress Bar:</label>
+    <progress value="40" max="100"></progress>
+</section>
+
+<!-- 7. NAVIGATION -->
+<section>
+    <h2>7. Navigation</h2>
+
+    <a href="#">Hyperlink Example</a>
+
+    <p>Breadcrumb:</p>
+    Home > Section > Page
+
+    <p>Tabs:</p>
+    <button>Tab 1</button>
+    <button>Tab 2</button>
+
+    <p>Pagination:</p>
+    <button>&laquo;</button>
+    <button>1</button>
+    <button>2</button>
+    <button>&raquo;</button>
+</section>
+
+<!-- 8. DISPLAY ELEMENTS -->
+<section>
+    <h2>8. Display Elements</h2>
+
+    <label>Label Example</label>
+    <p>Paragraph text block.</p>
+    <h3>Heading Example</h3>
+
+    <span title="Tooltip text">Hover for Tooltip</span>
+
+    <p>Badge: <span style="background:#2d6cdf;color:white;padding:4px;border-radius:4px;">New</span></p>
+</section>
+
+<!-- 9. CONTAINERS -->
+<section>
+    <h2>9. Containers</h2>
+
+    <div class="card">This is a card container.</div>
+
+    <button class="accordion" onclick="toggleAccordion('acc1')">Accordion</button>
+    <div id="acc1" class="panel">Accordion content goes here.</div>
+
+    <button onclick="alert('Modal popup example')">Open Modal</button>
+</section>
+
+<!-- 10. TABLES -->
+<section>
+    <h2>10. Tables & Grids</h2>
+
+    <table>
+        <tr><th>Name</th><th>Role</th></tr>
+        <tr><td>John</td><td>Tester</td></tr>
+        <tr><td>Mary</td><td>Developer</td></tr>
+    </table>
+</section>
+
+<!-- 11. IMAGES -->
+<section>
+    <h2>11. Images & Icons</h2>
+
+    <img src="https://via.placeholder.com/100" alt="Thumbnail">
+    <p>Avatar:</p>
+    <img src="https://via.placeholder.com/50" style="border-radius:50%;">
+</section>
+
+<!-- 12. ADVANCED -->
+<section>
+    <h2>12. Advanced Controls</h2>
+
+    <label>Autocomplete:</label>
+    <input list="names">
+    <datalist id="names">
+        <option value="John">
+        <option value="Mary">
+        <option value="Alex">
+    </datalist>
+
+    <label>Toggle Switch:</label>
+    <label class="toggle">
+        <input type="checkbox">
+        <span class="slider"></span>
+    </label>
+
+    <p>Chips:</p>
+    <span style="padding:5px;background:#ddd;border-radius:20px;">Chip 1</span>
+    <span style="padding:5px;background:#ddd;border-radius:20px;">Chip 2</span>
+</section>
+
+<!-- 13. FORM CONTROLS -->
+<section>
+    <h2>13. Form Controls</h2>
+
+    <form>
+        <fieldset>
+            <legend>Sample Form</legend>
+
+            <label>Required Field:</label>
+            <input type="text" required>
+
+            <p style="color:red;">* Required field</p>
+        </fieldset>
+    </form>
+</section>
+
+</body>
+</html>
